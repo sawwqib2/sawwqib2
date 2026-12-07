@@ -9,12 +9,8 @@
 
 <br/>
 
-<a href="https://github.com/sawwqibcodes">
-<img src="https://img.shields.io/github/followers/sawwqibcodes?label=Followers&style=for-the-badge&logo=github&color=181717"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=sawwqibcodes&style=for-the-badge&color=65e6c5&label=PROFILE+VIEWS"/>
-
 </div>
+
 
 ---
 
