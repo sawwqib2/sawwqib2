@@ -52,6 +52,9 @@ me = Saqib()
 <a href="https://t.me/sawwqibcodes">
 <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
 </a>
+<a href="https://instagram.com/sawwqibcodes">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
 
 </div>
 
@@ -59,13 +62,7 @@ me = Saqib()
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sawwqibcodes&show_icons=true&theme=transparent&hide_border=true&title_color=65e6c5&icon_color=65e6c5&text_color=aaaaaa&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawwqibcodes&layout=compact&theme=transparent&hide_border=true&title_color=65e6c5&text_color=aaaaaa" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=sawwqibcodes&theme=transparent&hide_border=true&ring=65E6C5&fire=65E6C5&currStreakLabel=65E6C5" />
+<img width="70%" src="https://streak-stats.demolab.com?user=sawwqib2&theme=transparent&hide_border=true&ring=65E6C5&fire=65E6C5&currStreakLabel=65E6C5" />
 
 </div>
 
