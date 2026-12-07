@@ -36,15 +36,6 @@ me = Saqib()
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,nextjs,react,kotlin,flask,firebase,supabase,sqlite,git,github,vscode,androidstudio,linux,ubuntu,vercel&theme=dark" />
 
-## 🎬 YouTube
-
-<div align="center">
-
-[![Subscribe](https://img.shields.io/badge/SUBSCRIBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@sawwiqb)
-
-**Sawwqib Codes**
-
-</div>
 
 ## 🌐 Connect With Me
 
