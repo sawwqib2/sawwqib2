@@ -46,7 +46,6 @@ me = Saqib()
 [![Telegram](https://img.shields.io/badge/Telegram-1E84B6?style=for-the-badge&logo=telegram)](https://t.me/sawwqibcodes)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x)](https://x.com/s_aww_qib)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/sawwqibcodes)
-
 [![My App Store](https://img.shields.io/badge/MY_APP_STORE-65E6C5?style=for-the-badge&logo=googleplay&logoColor=09090b)](https://sawwqib.rf.gd/store)
 
 </div>
