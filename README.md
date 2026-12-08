@@ -5,7 +5,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=65E6C5&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Saqib+%F0%9F%91%8B;I+build+things+with+code.;Exploring+AI+%26+Web+Development.;Turning+ideas+into+reality." />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=googlechrome&logoColor=65e6c5)](https://sawwqib.rf.gd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-09090b?style=for-the-badge&logo=googlechrome&logoColor=65e6c5)](https://sawwqib.vercel.app)
 [![YouTube](https://img.shields.io/badge/YouTube-09090b?style=for-the-badge&logo=youtube&logoColor=red)](https://youtube.com/@sawwiqb)
 [![Telegram](https://img.shields.io/badge/Telegram-09090b?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/sawwqibcodes)
 [![X](https://img.shields.io/badge/X-09090b?style=for-the-badge&logo=x&logoColor=white)](https://x.com/s_aww_qib)
@@ -46,7 +46,7 @@ me = Saqib()
 [![Telegram](https://img.shields.io/badge/Telegram-1E84B6?style=for-the-badge&logo=telegram)](https://t.me/sawwqibcodes)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x)](https://x.com/s_aww_qib)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/sawwqibcodes)
-[![My App Store](https://img.shields.io/badge/MY_APP_STORE-65E6C5?style=for-the-badge&logo=googleplay&logoColor=09090b)](https://sawwqib.rf.gd/store)
+[![My App Store](https://img.shields.io/badge/MY_APP_STORE-65E6C5?style=for-the-badge&logo=googleplay&logoColor=09090b)](https://sawwqib.vercel.app/store)
 
 </div>
 
